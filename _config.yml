@@ -89,8 +89,8 @@ author:
     - label: "Bluesky"
       icon: "fab fa-fw fa-square-bluesky"
       url: "https://bsky.app/profile/lvzon.bsky.social"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
+    - label: "X/Twitter"
+      icon: "fab fa-fw fa-square-x-twitter"
       url: "https://x.com/levienvanzon"
 
 social:
@@ -106,15 +106,27 @@ social:
 
 footer:
   links:
+    - label: "Substack"
+      icon: "fas fa-fw fa-link"
+      url: "https://lvzon.substack.com"
+    - label: "Podcast"
+      icon: "fas fa-fw fa-podcast"
+      url: "https://sustainsubstance.org/podcast"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/lvzon"
+    - label: "Bluesky"
+      icon: "fab fa-fw fa-square-bluesky"
+      url: "https://bsky.app/profile/lvzon.bsky.social"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://lvzon.github.com"
+    - label: "Youtube"
+      icon: "fab fa-fw fa-youtube"
+      url: "https://www.youtube.com/@lvzon"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       url: "https://www.instagram.com/sustainsubstance"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://x.com/levienvanzon"
 
 defaults:
   # _posts
@@ -123,7 +135,7 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: true
+      author_profile: false
       read_time: true
       comments: true
       share: true
@@ -134,7 +146,7 @@ defaults:
       type: pages
     values:
       layout: single
-      author_profile: true
+      author_profile: false
 
 category_archive:
   type: liquid
