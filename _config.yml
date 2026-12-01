@@ -69,7 +69,7 @@ author:
       icon: "fas fa-fw fa-link"
       url: "https://lvzon.substack.com"
     - label: "Podcast"
-      icon: "fas fa-fw fa-link"
+      icon: "fas fa-fw fa-podcast"
       url: "https://sustainsubstance.org/podcast"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
@@ -79,12 +79,12 @@ author:
       url: "https://lvzon.github.com"
     - label: "Youtube"
       icon: "fab fa-fw fa-youtube"
-      url: "https://www.youtube.com/playlist?list=PLTCdtEYt-2bUet4p6pWGSU5moHEGU_YTv"
+      url: "https://www.youtube.com/@lvzon"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       url: "https://www.instagram.com/sustainsubstance"
     - label: "Facebook"
-      icon: "fab fa-fw fa-instagram"
+      icon: "fab fa-fw fa-facebook"
       url: "https://www.facebook.com/sustainsubstance"
     - label: "Bluesky"
       icon: "fab fa-fw fa-square-bluesky"
@@ -98,8 +98,10 @@ social:
   name:  Levien van Zon # If the user or organization name differs from the site's name
   links:
     - "https://www.linkedin.com/in/lvzon"
-    - "https://www.instagram.com/sustainsubstance"
     - "https://lvzon.substack.com"
+    - "https://www.instagram.com/sustainsubstance"
+    - "https://www.youtube.com/@lvzon"
+    - "https://podcasts.apple.com/us/podcast/the-substance-of-sustainability-podcast/id1745586120"
 
 
 footer:
