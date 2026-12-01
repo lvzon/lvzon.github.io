@@ -14,6 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: lvzon.com
+name: Levien van Zon
 email:
 description: >- # this means to ignore newlines until "baseurl:"
   Writings and work on sustainability, complexity and system health by Levien van Zon.
@@ -24,6 +25,7 @@ twitter_username: levienvanzon
 github_username: lvzon
 minimal_mistakes_skin: default
 search: true
+locale: "en-GB"
 
 # Build settings
 markdown: kramdown
@@ -66,27 +68,51 @@ author:
     - label: "Substack"
       icon: "fas fa-fw fa-link"
       url: "https://lvzon.substack.com"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://x.com/levienvanzon"
+    - label: "Podcast"
+      icon: "fas fa-fw fa-link"
+      url: "https://sustainsubstance.org/podcast"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/lvzon"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://lvzon.github.com"
+    - label: "Youtube"
+      icon: "fab fa-fw fa-youtube"
+      url: "https://www.youtube.com/playlist?list=PLTCdtEYt-2bUet4p6pWGSU5moHEGU_YTv"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       url: "https://www.instagram.com/sustainsubstance"
+    - label: "Facebook"
+      icon: "fab fa-fw fa-instagram"
+      url: "https://www.facebook.com/sustainsubstance"
+    - label: "Bluesky"
+      icon: "fab fa-fw fa-square-bluesky"
+      url: "https://bsky.app/profile/lvzon.bsky.social"
+    - label: "Twitter"
+      icon: "fab fa-fw fa-twitter-square"
+      url: "https://x.com/levienvanzon"
+
+social:
+  type:  Person # Person or Organization (defaults to Person)
+  name:  Levien van Zon # If the user or organization name differs from the site's name
+  links:
+    - "https://www.linkedin.com/in/lvzon"
+    - "https://www.instagram.com/sustainsubstance"
+    - "https://lvzon.substack.com"
+
 
 footer:
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://x.com/levienvanzon"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://lvzon.github.com"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       url: "https://www.instagram.com/sustainsubstance"
+    - label: "Twitter"
+      icon: "fab fa-fw fa-twitter-square"
+      url: "https://x.com/levienvanzon"
 
 defaults:
   # _posts
