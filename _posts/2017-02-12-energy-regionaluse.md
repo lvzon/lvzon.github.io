@@ -10,5 +10,5 @@ link: https://sustainsubstance.org/energy-regionaluse.html
 read_time: false
 ---
 
-There are large differences in energy use between regions and countries. Renewable energy sources provide only a very small fraction of the energy used in the industrialised world.
+An examination of the large differences in energy use between regions and countries, and the marginal role played by non-biomass renewable energy in 2015.
 

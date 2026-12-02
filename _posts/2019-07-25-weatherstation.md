@@ -7,5 +7,5 @@ link: https://gnuritas.org/weatherstation.html
 read_time: false
 ---
 
-The first incarnation of a simple weather station for Ecosystem Restoration Camp Altiplano in Spain.
+The first incarnation of a simple Arduino-based weather station for Ecosystem Restoration Camp Altiplano in Spain.
 

@@ -68,6 +68,9 @@ author:
     - label: "Substack"
       icon: "fas fa-fw fa-link"
       url: "https://lvzon.substack.com"
+    - label: "Article series"
+      icon: "fas fa-fw fa-link"
+      url: "https://sustainsubstance.org/articles"      
     - label: "Podcast"
       icon: "fas fa-fw fa-podcast"
       url: "https://sustainsubstance.org/podcast"
@@ -137,7 +140,8 @@ defaults:
       layout: single
       author_profile: false
       read_time: true
-      comments: true
+      show_date: true
+      comments: false
       share: true
       related: true
   # _pages
