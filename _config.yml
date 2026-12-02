@@ -32,7 +32,7 @@ markdown: kramdown
 remote_theme: mmistakes/minimal-mistakes
 # Outputting
 permalink: /:categories/:title/
-paginate: 10 # amount of posts to show
+paginate: 20 # amount of posts to show
 paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
@@ -69,7 +69,7 @@ author:
       icon: "fas fa-fw fa-link"
       url: "https://lvzon.substack.com"
     - label: "Article series"
-      icon: "fas fa-fw fa-link"
+      icon: "fas fa-fw fa-newspaper"
       url: "https://sustainsubstance.org/articles"      
     - label: "Podcast"
       icon: "fas fa-fw fa-podcast"
