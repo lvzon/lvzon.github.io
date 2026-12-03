@@ -1,27 +1,8 @@
-# Minimal Mistakes remote theme starter
+# [lvzon.com](https://lvzon.com)
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+Personal website of Levien van Zon, based on the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes) and hosted on Github Pages.
 
-Contains basic configuration to get you a site with:
+This website collects work and writing that may be of interest to others. My longread-articles and podcast episodes are for a general public and mostly focus on sustainability, complex systems, system health and social narratives. Occasionally I also write more in-depth about various technical subjects, ranging from biology and other sciences to energy, electronics and software.
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
+Currently, this site mostly brings together content hosted on other sites, notably my [Substack](https://lvzon.substack.com/) and [The Substance of Sustainability](https://sustainsubstance.org/articles), and my old website [gnuritas.org](https://gnuritas.org).
 
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
-
----
-
-## Troubleshooting
-
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
-
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
